@@ -34,8 +34,13 @@ EC2 Instance → CloudWatch Metrics → CloudWatch Alarm → Amazon SNS → Emai
 - Threshold: Greater than 70%
 - Notification: Amazon SNS email
 
-## Testing
-Successfully tested SNS email delivery by publishing a test message and receiving the notification in the registered email inbox.
+## Validation and Testing
+- Verified EC2 CPU utilization metrics in CloudWatch.
+- Created a CloudWatch alarm with a 70% CPU threshold.
+- Verified that the alarm reached the OK state.
+- Confirmed SNS email subscription.
+- Tested SNS email delivery by publishing a test message.
+- Actual high-CPU alarm triggering remains a future improvement.
 
 ## Outcome
 Implemented an AWS monitoring and alerting solution to monitor EC2 CPU utilization and deliver email notifications through Amazon SNS.
